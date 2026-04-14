@@ -77,7 +77,7 @@
 
 ## Contact
 
-- Email: ayazahmes.se22@gmail.com
+- Email: ayazahmed.se22@gmail.com
 - LinkedIn: https://linkedin.com/in/ayazwastaken
 
 ---
